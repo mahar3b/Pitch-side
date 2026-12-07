@@ -69,6 +69,8 @@ def main():
         ("sql", os.path.join(here, "dimensions.sql")),
         ("sql", os.path.join(here, "facts.sql")),
         ("sql", os.path.join(here, "data_quality.sql")),
+        ("sql", os.path.join(repo_root, "05_Analytics", "Views.sql")),
+        ("sql", os.path.join(repo_root, "05_Analytics", "Indexing.sql")),
     ]
 
     print("============================================================")

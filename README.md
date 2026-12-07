@@ -86,7 +86,15 @@ Pitch-side/
 │   └── run_all.py                            # Idempotent master pipeline runner
 ├── 04_Data_Warehouse/
 │   └── warehouse.sql                         # Complete DDL for project_dw star schema
-├── 05_Analytics/                             # Phase 3 analytical SQL & OLAP scripts (upcoming)
+├── 05_Analytics/
+│   ├── Analytical.sql                        # 10 business question queries + MoM LAG() growth
+│   ├── OLAP.sql                              # 3-level ROLLUP, 2-dim CUBE, GROUPING SETS
+│   ├── Views.sql                             # 6 reporting views in project_reporting
+│   └── Indexing.sql                          # B-Tree indexes + EXPLAIN (ANALYZE, BUFFERS)
+├── 06_Dashboard/                             # Power BI Desktop (.pbip / .pbix)
+├── project_documentation/
+│   ├── Phase2_Reports/                       # Data Cleaning & Data Quality PDFs
+│   └── Phase3_Reports/                       # Indexing Report & Business Insights PDFs
 ├── .gitignore                                # Ignores .env and temporary files
 └── README.md
 ```
